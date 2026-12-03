@@ -60,3 +60,6 @@ venv/
 
 # Entornos locales Tailscale/LAN (solo .env.example se versiona)
 .env.tailscale
+
+# Artefactos de release (el APK se publica como asset en GitHub Releases)
+/dist/
