@@ -1,0 +1,92 @@
+{
+  "_comentario": "Datos de muestra del formato que devuelve la herramienta party_profile (MCP datosmcp). Sustitúyelos por la respuesta real cuando se ejecute sync:party-profiles con DATOSMCP_API_KEY.",
+  "data": [
+    {
+      "name": "Unidad Nacional de la Esperanza",
+      "acronym": "UNE",
+      "profile": {
+        "party": "Unidad Nacional de la Esperanza",
+        "tse": {
+          "register_number": "FIN 0004",
+          "status": "Vigente",
+          "registered_on": "2001-09-05"
+        },
+        "secretary_general": "Luis Ricardo González Mazariegos",
+        "headquarters": "12 calle 3-43, zona 1, ciudad de Guatemala",
+        "website": "https://une.org.gt",
+        "members_over_time": [
+          {"year": 2023, "total": 987654},
+          {"year": 2024, "total": 1001234},
+          {"year": 2025, "total": 1043998}
+        ],
+        "deputies_in_congress": ["Ejemplo A", "Ejemplo B"],
+        "registered_candidates_2027": ["Ejemplo A"],
+        "source_url": "https://www.tse.org.gt/component/content/article/informes-organizaciones-politicas",
+        "summary": "Partido de carácter nacional inscrito ante el TSE desde 2001."
+      }
+    },
+    {
+      "name": "Movimiento Semilla",
+      "acronym": "SEMILLA",
+      "profile": {
+        "party": "Movimiento Semilla",
+        "tse": {
+          "register_number": "FIN 0032",
+          "status": "Vigente",
+          "registered_on": "2017-09-11"
+        },
+        "secretary_general": "Semilla Ejemplo de Secretaría General",
+        "headquarters": "6a avenida 8-14, zona 1, ciudad de Guatemala",
+        "website": "https://semilla.gt",
+        "members_over_time": [{"year": 2025, "total": 45210}],
+        "registered_candidates_2027": ["Ninguno aún"],
+        "source_url": "https://www.tse.org.gt/component/content/article/informes-organizaciones-politicas"
+      }
+    },
+    {
+      "name": "Partido Cabal",
+      "acronym": "CABAL",
+      "profile": {
+        "party": "Partido Cabal",
+        "tse": {
+          "register_number": "FIN 0058",
+          "status": "Vigente",
+          "registered_on": "2021-01-14"
+        },
+        "secretary_general": "CABAL Ejemplo de Secretaría General",
+        "headquarters": "Avenida Ejemplo 12-34, zona 10, ciudad de Guatemala",
+        "website": "https://cabal.gt",
+        "members_over_time": [{"year": 2025, "total": 88213}],
+        "source_url": "https://www.tse.org.gt/component/content/article/informes-organizaciones-politicas"
+      }
+    },
+    {
+      "name": "Todos",
+      "acronym": "TODOS",
+      "profile": {
+        "party": "Todos",
+        "tse": {
+          "register_number": "FIN 0049",
+          "status": "Vigente",
+          "registered_on": "2019-08-08"
+        },
+        "secretary_general": "TODOS Ejemplo de Secretaría General",
+        "headquarters": "16 calle 6-55, zona 1, ciudad de Guatemala",
+        "members_over_time": [{"year": 2025, "total": 31044}],
+        "source_url": "https://www.tse.org.gt/component/content/article/informes-organizaciones-politicas"
+      }
+    },
+    {
+      "name": "Partido Fantasma del Futuro",
+      "acronym": "PF",
+      "profile": {
+        "party": "Partido Fantasma del Futuro",
+        "tse": {
+          "register_number": "FIN 0999",
+          "status": "En trámite"
+        },
+        "source_url": "https://www.tse.org.gt/component/content/article/informes-organizaciones-politicas"
+      }
+    }
+  ]
+}

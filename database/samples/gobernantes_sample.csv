@@ -1,0 +1,11 @@
+nombre,cargo,partido,siglas,departamento,municipio,periodo,biografia,trayectoria,url_fuente,numero_papeleta
+Vocero de la plataforma cívica,Presidente,Movimiento Semilla,SEMILLA,,,2027-2031,Perfil de muestra para validar la importación de datos abiertos (no es una candidatura real).,Trayectoria de muestra: participación en foros ciudadanos.,https://gobernantes.info/gt/,1
+Ficha de prueba vicepresidencial,Vicepresidente,Visión con Valores,VAMOS,,,2027-2031,Perfil de muestra para validar el upsert del perfil y la fuente oficial.,Trayectoria de muestra.,https://gobernantes.info/gt/,1
+Candidatura distrital de muestra,Diputado distrital,Unidad Nacional de la Esperanza,UNE,Guatemala,,2027-2031,Perfil de muestra para distrito departamental.,Trayectoria de muestra.,https://gobernantes.info/gt/,4
+Alcaldía de muestra Mixco,Alcalde,Partido Cabal,CABAL,Guatemala,Mixco,2027-2031,Perfil de muestra para cargo municipal con municipio.,Trayectoria de muestra.,https://gobernantes.info/gt/,7
+Alcaldía de muestra Quetzaltenango,Alcaldesa,Todos,TODOS,Quetzaltenango,Quetzaltenango,2027-2031,Perfil de muestra de una alcaldesa (cargo femenino normalizado a 'alcalde').,,https://gobernantes.info/gt/,2
+Concejalía de muestra,Concejal,Valor,VALOR,Quiché,Santa Cruz del Quiché,2027-2031,Perfil de muestra para concejalía.,,https://gobernantes.info/gt/,3
+Fila con departamento inexistente,Alcalde,Movimiento Semilla,SEMILLA,Narnia,Lámpara,2027-2031,Esta fila debe fallar y quedar registrada como error.,,https://gobernantes.info/gt/,9
+Fila con cargo desconocido,Embajador plenipotenciario,Movimiento Semilla,SEMILLA,,,2027-2031,Esta fila debe fallar por cargo no reconocido.,,https://gobernantes.info/gt/,10
+Fila con período inválido,Presidente,Movimiento Semilla,SEMILLA,,,2027-2040,Esta fila debe fallar porque el período no abarca cuatro años.,,https://gobernantes.info/gt/,11
+,Presidente,Movimiento Semilla,SEMILLA,,,2027-2031,Esta fila debe fallar por no tener nombre.,,,
