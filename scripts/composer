@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export COMPOSER_CACHE_DIR="$ROOT/.data/composer-cache"
+exec "$ROOT/scripts/php" "$ROOT/.tools/composer.phar" "$@"

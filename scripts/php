@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+# PHP 8.5 portable del proyecto (sin instalación en el sistema).
+#
+# - Resuelve las rutas en tiempo de ejecución (nada hardcodeado fuera del proyecto).
+# - Exporta PHPRC para que los subprocesos PHP (p. ej. los scripts de Composer o
+#   `artisan serve`) hereden esta misma configuración con sus extensiones.
+set -euo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+INI="$ROOT/.tools/php.ini"
+EXT_DIR="$ROOT/.tools/root/usr/lib/php/20250925"
+
+# `extension_dir` se reescribe en cada ejecución para que el .ini sea portable.
+if ! grep -qx "extension_dir=$EXT_DIR" "$INI" 2>/dev/null; then
+  sed -i "s|^extension_dir=.*$|extension_dir=$EXT_DIR|" "$INI"
+fi
+
+export PHPRC="$INI"
+export LD_LIBRARY_PATH="$ROOT/.tools/root/usr/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$ROOT/.tools/root/usr/bin/php8.5" -c "$INI" "$@"
