@@ -1,0 +1,62 @@
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.codex
+/.cursor/
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/fonts-manifest.dev.json
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+_ide_helper.php
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Runtime portable y datos locales del proyecto (no versionar binarios ni clusters)
+/.tools/
+/.data/
+*.sqlite
+*.sqlite-journal
+*.dump
+*.pem
+/database/database.sqlite
+
+# Datasets crudos (OpenSanctions ~461MB) — se descargan con scripts/scraping
+/data/*.csv
+/data/*.json
+/data/*.ndjson
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Flutter/Dart artefactos de build y dependencias
+/mobile/build/
+/mobile/.dart_tool/
+/mobile/.flutter-plugins
+/mobile/.flutter-plugins-dependencies
+/mobile/android/.gradle/
+/mobile/android/local.properties
+/mobile/ios/Pods/
+/mobile/ios/.symlinks/
+
+# Entornos locales Tailscale/LAN (solo .env.example se versiona)
+.env.tailscale
